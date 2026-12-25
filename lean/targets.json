@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EAA-SunBinaryShiftCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d466ffc35a0d68f7cb40090cee73d38124b24d5e32e650fa6cfc844e877f7307",
+      "source": {
+        "revision": "7d2788b2f50bce4a05a05dd851914e049c45a97b",
+        "path": "README.md",
+        "sha256": "9be0d31a2a94d1f2104afdd5facfda08d09c292c7235e8e10e3656a6e7280f11",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines five and six, Conjecture one.",
+        "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIs $r(n)>0$ for every positive integer $n$?",
+          "title": "Can a fourth power and two squares with two possible shifts represent every positive integer?",
+          "value": "The question asks if two shifts suffice for every positive integer."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，令 $r(n)$ 为满足下式的有序四元组 $(x,y,z,w)$ 的个数，其中 $x,y,z$ 为非负整数，$w\\in\\{0,1\\}$。\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\n是否对每个正整数 $n$ 都有 $r(n)>0$？",
+          "title": "四次幂与两个平方搭配两种常数项能否表示每个正整数",
+          "value": "问题是两种常数项能否覆盖所有正整数。"
+        }
+      }
+    }
+  }
 }
