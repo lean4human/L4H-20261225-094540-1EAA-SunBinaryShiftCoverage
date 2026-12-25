@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "domain",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "order",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "The witness uses the coordinate order given at the source definition and preserves the exponent as the last coordinate.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The witness uses the coordinate order given at the source definition and preserves the exponent as the last coordinate.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. The witness uses the coordinate order given at the source definition and preserves the exponent as the last coordinate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "shift",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "identity",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "positive",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the positive shift makes the equality impossible, so the guard is essential.",
+      "clause": "exists",
+      "conclusion": "The exact admissibility predicate is required, with the exponent restricted to two choices.",
+      "definitions": "The witness is an actual ordered tuple and obeys the whole cleared equation.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The witness is an actual ordered tuple and obeys the whole cleared equation.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index has its own existentially quantified ordered tuple.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five and six. The witness is an actual ordered tuple and obeys the whole cleared equation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0e1f77d4de60afbc1615af5ee1147a6bde6a96ca81946b0ff0c694aa17f04f5b",
+  "repository": "lean4human/L4H-20261225-094540-1EAA-SunBinaryShiftCoverage",
+  "reviewer_operation": "site-review-v4-MgscCnjrNS-B4BuU4Nm16eT78KMJj_zp42pZCKE0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against lines five and six of the pinned author edition and both translations. Every positive natural index has its own existentially quantified ordered tuple. The exact admissibility predicate is required, with the exponent restricted to two choices. At zero the positive shift makes the equality impossible, so the guard is essential.",
+  "source_digest": "9be0d31a2a94d1f2104afdd5facfda08d09c292c7235e8e10e3656a6e7280f11",
+  "target_id": "proposition"
+}

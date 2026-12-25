@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d466ffc35a0d68f7cb40090cee73d38124b24d5e32e650fa6cfc844e877f7307",
-      "source": {
-        "revision": "7d2788b2f50bce4a05a05dd851914e049c45a97b",
-        "path": "README.md",
-        "sha256": "9be0d31a2a94d1f2104afdd5facfda08d09c292c7235e8e10e3656a6e7280f11",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines five and six, Conjecture one.",
-        "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIs $r(n)>0$ for every positive integer $n$?",
@@ -35,7 +23,43 @@
           "title": "四次幂与两个平方搭配两种常数项能否表示每个正整数",
           "value": "问题是两种常数项能否覆盖所有正整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The corrected domain excludes zero. There is no upper limit.",
+        "correspondence": {
+          "conclusion": "At least one ordered quadruple gives that integer.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Each coordinate is bounded for fixed input. Existence is equivalent to positivity of the finite count.",
+          "definitions": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+          "hypotheses": "Every positive integer.",
+          "reviewer": "site-review-v4-MgscCnjrNS-B4BuU4Nm16eT78KMJj_zp42pZCKE0",
+          "scope": "The corrected domain excludes zero. There is no upper limit.",
+          "source_statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIs $r(n)>0$ for every positive integer $n$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+        "evidence": {
+          "audit_sha256": "e795c8edabdf03bf1a26e5a0e913593f3895db840243610a57610f008cedb8f2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0e1f77d4de60afbc1615af5ee1147a6bde6a96ca81946b0ff0c694aa17f04f5b"
+        },
+        "nonvacuity": "At the first input the first two coordinates and the exponent are zero and the third coordinate is seven. The count is one.",
+        "preparer": "site-publication-7d2788b2f50bce4a05a05dd851914e049c45a97b",
+        "reviewer": "site-review-v4-MgscCnjrNS-B4BuU4Nm16eT78KMJj_zp42pZCKE0",
+        "source_sha256": "9be0d31a2a94d1f2104afdd5facfda08d09c292c7235e8e10e3656a6e7280f11",
+        "target_digest": "d466ffc35a0d68f7cb40090cee73d38124b24d5e32e650fa6cfc844e877f7307"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines five and six, Conjecture one.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence.",
+        "revision": "7d2788b2f50bce4a05a05dd851914e049c45a97b",
+        "sha256": "9be0d31a2a94d1f2104afdd5facfda08d09c292c7235e8e10e3656a6e7280f11"
+      },
+      "state": "ready",
+      "target_digest": "d466ffc35a0d68f7cb40090cee73d38124b24d5e32e650fa6cfc844e877f7307"
     }
   }
 }
